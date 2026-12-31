@@ -1,0 +1,27 @@
+{
+	"name": "tr_daily_employees",
+	"properties": {
+		"annotations": [],
+		"runtimeState": "Stopped",
+		"pipelines": [
+			{
+				"pipelineReference": {
+					"referenceName": "pl_copy_employees",
+					"type": "PipelineReference"
+				},
+				"parameters": {
+					"p_department": "IT"
+				}
+			}
+		],
+		"type": "ScheduleTrigger",
+		"typeProperties": {
+			"recurrence": {
+				"frequency": "Day",
+				"interval": 1,
+				"startTime": "2026-12-30T09:00:00",
+				"timeZone": "India Standard Time"
+			}
+		}
+	}
+}

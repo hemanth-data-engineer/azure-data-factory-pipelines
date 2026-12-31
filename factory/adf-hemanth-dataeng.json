@@ -1,0 +1,16 @@
+{
+	"name": "adf-hemanth-dataeng",
+	"properties": {
+		"trustModeClaimForMi": {
+			"value": "Disabled",
+			"editable": true,
+			"isExplicitlySet": false
+		}
+	},
+	"location": "centralus",
+	"identity": {
+		"type": "SystemAssigned",
+		"principalId": "62a4b31b-bf61-43ad-b294-9369d9b8dca0",
+		"tenantId": "5f8ddb1d-539d-476a-be44-d1691aef81c6"
+	}
+}
