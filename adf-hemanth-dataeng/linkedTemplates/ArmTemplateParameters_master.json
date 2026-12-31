@@ -1,0 +1,33 @@
+{
+	"$schema": "https://schema.management.azure.com/schemas/2015-01-01/deploymentParameters.json#",
+	"contentVersion": "1.0.0.0",
+	"parameters": {
+		"factoryName": {
+			"value": "adf-hemanth-dataeng"
+		},
+		"ls_azure_sql_password": {
+			"value": ""
+		},
+		"ls_adls_gen2_properties_typeProperties_url": {
+			"value": "https://adlshemanthdataeng01.dfs.core.windows.net/"
+		},
+		"ls_azure_sql_properties_typeProperties_server": {
+			"value": "sqlschooldataeng.database.windows.net"
+		},
+		"ls_azure_sql_properties_typeProperties_database": {
+			"value": "AzureSQLDBOLTP"
+		},
+		"ls_azure_sql_properties_typeProperties_userName": {
+			"value": "sqlhemanth"
+		},
+		"tr_daily_employees_properties_pl_copy_employees_parameters_p_department": {
+			"value": "IT"
+		},
+		"containerUri": {
+			"value": ""
+		},
+		"containerSasToken": {
+			"value": ""
+		}
+	}
+}
